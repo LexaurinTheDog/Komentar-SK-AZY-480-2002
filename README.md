@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 480/2002 Z. z., o azyle
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený ustanovením čl. I § 91 bod 1 zákona č. 69/2026 Z. z. o medzinárodnej ochrane a o zmene a doplnení niektorých zákonov s účinnosťou od 12. 6. 2026; komentované znenie bolo účinné do 11. 6. 2026. Komentár zachytáva predchádzajúci právny stav a nie je výkladom platného práva (pozri komentár k zákonu č. 69/2026 Z. z., [Komentar-SK-MOCH-69-2026](https://github.com/LexaurinTheDog/Komentar-SK-MOCH-69-2026)).
+
 Odborný komentár k slovenskému Zákonu o azyle — základnému predpisu upravujúcemu konanie o poskytnutí azylu alebo doplnkovej ochrany, podmienky pobytu žiadateľa o azyl, práva a povinnosti žiadateľa a azylanta, dočasné útočisko, zaistenie žiadateľa, ako aj integráciu azylantov a osôb s doplnkovou ochranou. Zákon nadobudol účinnosť 1. januára 2003. Komentár sa venuje jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 56) — **96 paragrafových jednotiek**; novelizačné články Čl. II a nasl., ktorými sa menia a dopĺňajú iné zákony, nie sú predmetom tohto komentára.
 
 Konsolidované znenie k **1. 3. 2025**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2002/480/20250301.html).
