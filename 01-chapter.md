@@ -114,6 +114,13 @@ Táto kapitola pokrýva § 1 až § 18 zákona č. 480/2002 Z. z. o azyle. Zahŕ
 
 Toto ustanovenie je pojmovým jadrom celého zákona — definície v ňom sa používajú vo všetkých ostatných ustanoveniach. Kľúčová je dvojkoľajnosť medzinárodnej ochrany (písm. a)): azyl a doplnková ochrana sú dve samostatné formy ochrany s odlišnými podmienkami aj právnymi následkami, čo zodpovedá štruktúre kvalifikačnej smernice EÚ. Azyl (písm. b)) je viazaný na dôvody prenasledovania vymenované v Ženevskom dohovore (rasa, národnosť, náboženstvo, politické názory, príslušnosť k sociálnej skupine — pozri § 8), zatiaľ čo doplnková ochrana (písm. c)) chráni pred „vážnym bezprávím" bez ohľadu na dôvod, teda aj tam, kde chýba prenasledovací motív, ale hrozí trest smrti, mučenie alebo bezprostredné ohrozenie života v dôsledku ozbrojeného konfliktu (písm. f)). Definícia prenasledovania (písm. d)) a pôvodcu prenasledovania (písm. e)) je transpozíciou čl. 9 a 6 kvalifikačnej smernice — osobitne dôležité je uznanie neštátnych pôvodcov prenasledovania (bod 3), ktoré umožňuje priznať ochranu aj v prípadoch prenasledovania zo strany súkromných osôb (napríklad rodinní príslušníci pri prenasledovaní na základe pohlavia, kriminálne gangy), ak štát nie je schopný alebo ochotný poskytnúť ochranu. Definícia „žiadateľa" (písm. h)) je procesne významná tým, že postavenie žiadateľa (a z neho vyplývajúce práva, napríklad na zotrvanie na území a na poskytnutie ubytovania a stravy) trvá aj počas lehoty na podanie správnej žaloby a kasačnej sťažnosti a počas konania o nich — ide o transpozíciu zásady účinného opravného prostriedku. Písmená k) až m) zavádzajú koncepty krajiny pôvodu, bezpečnej krajiny pôvodu a bezpečnej tretej krajiny, ktoré sú základom pre zrýchlené alebo neprípustné konanie (§ 11 a § 12) — bezpečná krajina pôvodu musí kumulatívne spĺňať štyri podmienky (ochrana ľudských práv, absencia masového odchodu občanov z dôvodov prenasledovania, ratifikácia ľudskoprávnych zmlúv, umožnenie činnosti ľudskoprávnych organizácií), zatiaľ čo bezpečná tretia krajina musí zaručovať prístup k ochrane a rešpektovanie zásady non-refoulement. Písmená o) až t) vytvárajú typológiu azylových zariadení, ktorá zodpovedá jednotlivým fázam konania: záchytný tábor slúži na počiatočné umiestnenie, pobytový tábor na pobyt počas celého konania, prijímacie centrum predstavuje právnu fikciu nevstúpenia na územie pri žiadostiach podaných v tranzitnom priestore letiska, humanitné centrum slúži žiadateľom o dočasné útočisko a odídencom a integračné stredisko poskytuje prechodné ubytovanie po priznaní medzinárodnej ochrany.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sak/5/2026](https://obcan.justice.sk/content/public/item/c4d8732b-3626-4cdc-a718-000decf378da) — 30. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-5-2026.md)
+  > „Hoci každý typ vážneho bezprávia uvedený v § 2 písm. f/ zákona č. 480/2002 Z.z. (a tiež v článku 15 smernice č. 2011/95/EÚ) predstavuje samostatný dôvod na priznanie doplnkovej ochrany, ktorého podmienky musia byť v plnom rozsahu splnené na to, aby bola táto ochrana priznaná, nič to nemení na tom, že tento článok nezavádza hierarchické poradie medzi týmito rôznymi typmi vážneho bezprávia a nestanovuje žiadne poradie pri posudzovaní existencie reálneho rizika utrpenia niektorého typu tohto vážneho bezprávia.“
+  >
+  > „Možno len doplniť, aj s ohľadom na aktívne mobilizačné aktivity krajiny pôvodu, a teda, ak by došlo k narukovaniu žalobcu do armády, potom ani tento fakt by nič nemenil na tom, že vo vzťahu k žalobcovi by nebola splnená podmienka vážneho bezprávia vo svojej tretej forme, keďže, ako už podotkol správny súd s odkazom na rôzne jazykové verzie článku 15 písm. c/ smernice č. 2011/95/EÚ, ochrany sa môže úspešne domáhať iba civilná osoba, nie vojak zúčastňujúci sa na medzinárodnom ozbrojenom konflikte. Tento záver potvrdzuje aj tunajším súdom zmieňovaná judikatúra Súdneho dvora Európskej únie (C-465/07, C-901/19, C-125/22).“
+
 ### § 2a
 
 > Ministerstvo pri uplatňovaní tohto zákona zohľadňuje najlepší záujem maloletého.
@@ -242,6 +249,17 @@ Doručovanie žiadateľom je špecifickým odklonom od všeobecnej úpravy sprá
 
 Toto ustanovenie je hmotnoprávnym jadrom azylového práva a doslovne preberá definíciu utečenca z čl. 1 A ods. 2 Ženevského dohovoru o právnom postavení utečencov (1951), doplnenú o vnútroštátny dôvod podľa písmena b) (prenasledovanie za uplatňovanie politických práv a slobôd), ktorý presahuje rámec dohovoru a je špecifikom slovenskej právnej úpravy. Kumulatívne podmienky priznania azylu podľa písmena a) sú: (i) opodstatnenosť obáv (objektivizovaný štandard primeranej pravdepodobnosti, nie istoty), (ii) existencia prenasledovania alebo jeho hrozby (v zmysle definície § 2 písm. d) a e)), (iii) väzba prenasledovania na jeden z piatich taxatívne vymenovaných dôvodov (rasa, národnosť, náboženstvo, politické názory, príslušnosť k určitej sociálnej skupine — táto posledná kategória je v praxi najširšia a zahŕňa napríklad rodovo podmienené prenasledovanie, sexuálnu orientáciu alebo príslušnosť k prenasledovanej rodine) a (iv) neschopnosť alebo neochota žiadateľa vrátiť sa do krajiny pôvodu v dôsledku týchto obáv. Na rozdiel od doplnkovej ochrany (§ 13a) je azyl viazaný výlučne na tieto konvenčné dôvody — ak hrozba vážneho bezprávia nesúvisí so žiadnym z nich (napríklad všeobecné ohrozenie násilím ozbrojeného konfliktu bez individualizovaného prenasledovacieho motívu), prichádza do úvahy len doplnková ochrana.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sak/3/2026](https://obcan.justice.sk/content/public/item/c9fad268-6a38-4ec4-9925-d5247fdf4f4c) — 28. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-3-2026.md)
+  > „Pri posudzovaní skutkových okolností maloletého dieťaťa bez sprievodu je však potrebné venovať osobitnú pozornosť okolnostiam, ako je vývojové štádium dieťaťa, jeho obmedzené znalosti o podmienkach v krajine pôvodu a ich význam na účely právneho posúdenia statusu utečenca, vrátane jeho zraniteľnosti.“
+  >
+  > „Najvyšší správny súd v prvom rade uvádza, že samotná okolnosť, že žiadateľom o azyl je maloletá osoba (navyše bez sprievodu) automaticky bez ďalšieho nezakladá dôvod na udelenie azylu. Aj v týchto prípadoch je potrebné vychádzať z príslušných ustanovení zákona č. 480/2002 Z.z. (najmä § 2, § 8).“
+- *NSS SR* [2Sak/12/2022](https://obcan.justice.sk/content/public/item/d1edba55-588e-4872-9bc5-7c4b16a30255) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sak-12-2022.md)
+  > „Pokiaľ teda zdieľanie rovnakých názorov na rovnoprávne postavenie žien v spoločnosti možno považovať za vyjadrovanie určitého politického presvedčenia, hoc aj prisudzovaného, ide potom o prenasledovanie z iného azylovo relevantného dôvodu (politického presvedčenia) a nie na základe príslušnosti k sociálnej skupine.“
+  >
+  > „Z uvedených právnych téz rezultuje záver, že ak možno u žiadateľa o azyl identifikovať riziko prenasledovania z dôvodov zastávania určitých politických názorov podľa § 8 písm. a/ ZoA … má byť posudzovaný z tohto dôvodu a nie z dôvodu príslušnosti k určitej sociálnej skupine.“
+
 ### § 9
 
 > Udelenie azylu z humanitných dôvodov
@@ -249,6 +267,14 @@ Toto ustanovenie je hmotnoprávnym jadrom azylového práva a doslovne preberá 
 > Ministerstvo môže udeliť azyl z humanitných dôvodov, ak sa v konaní nezistia dôvody podľa § 8, § 10, § 13a a 13b.
 
 Ide o diskrečné (fakultatívne, „môže") oprávnenie ministerstva udeliť azyl aj tam, kde nie sú splnené podmienky konvenčného azylu (§ 8), azylu na účel zlúčenia rodiny (§ 10) ani doplnkovej ochrany (§ 13a, § 13b), ak si to vyžadujú humanitné dôvody. Tento inštitút slúži ako bezpečnostný ventil pre situácie, ktoré nezapadajú do prísnych zákonných kategórií medzinárodnej ochrany, ale z ľudského hľadiska si vyžadujú poskytnutie ochrany (napríklad vážne zdravotné dôvody, mimoriadne osobné pomery). Keďže ide o diskrečné rozhodnutie („môže udeliť"), žiadateľ naň nemá právny nárok v tom zmysle, ako je to pri azyle podľa § 8 alebo doplnkovej ochrane podľa § 13a, kde sú splnené zákonné podmienky spojené s povinnosťou ministerstva ochranu poskytnúť. Právne dôsledky azylu udeleného z humanitných dôvodov sa v niektorých aspektoch odlišujú od klasického azylu — najmä v otázke zániku (pozri § 14 ods. 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sak/1/2021](https://obcan.justice.sk/content/public/item/943be2e2-7e0f-4dad-8ada-061947211fd5) — 29. 9. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sak-1-2021.md)
+  > „Z dikcie zákona (vzhľadom na správne uváženie) vyplýva, že na udelenie azylu z humanitných dôvodov nie je právny nárok a správne súdy, ktoré preskúmavajú rozhodnutia Ministerstva vnútra - migračného úradu (v texte aj „žalovaný“), neurčujú žalovanému, ktoré dôvody má považovať za dostatočné pre udelenie azylu z humanitných dôvodov, a teda ani zrušovať jeho rozhodnutia preto, že nepovažovalo za dostatočný dôvod niektorý, ktorý by z pohľadu správneho súdu takýmto mal byť.“
+  *Poznámka:* Rozhodnutie cituje skoršie znenie § 9 (odkaz len na § 8); aktuálne znenie podmieňuje humanitárny azyl nezistením dôvodov podľa § 8, § 10, § 13a a 13b.
+- *NS SR* [1Sžak/2/2017](https://www.nsud.sk/data/att/c45/577956.9f7948.pdf) — 28. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-2-2017.md)
+  > „Správny orgán postupujúc v súlade so zásadou individuálneho posudzovania žiadosti o udelenie medzinárodnej ochrany sa v rámcu ústavných mantinelov môže pohybovať relatívne voľne v medziach správneho uváženia a pokiaľ je v žiadosti obsiahnutý humanitárny prvok musí sa s touto skutočnosťou vysporiadať a vysvetliť dôvody, ktoré ho viedli k prijatému záveru v odôvodnení svojho rozhodnutia. Aj keď právna teória a súdy plne rešpektujú oprávnenie správneho orgánu ustáliť v konkrétnom prípade naplnenie obsahu pojmu „humanitný dôvod“ a podriadiť ho pod ust. § 9 zák. č. 480/2002 Z.z. … aj takýto záver nie je vylúčený z posúdenia súdom z hľadiska, či nevybočil z medzí a hľadísk stanovených zákonom (§ 27 ods. 2 S.s.p), či bol v súlade s pravidlami logického uvažovania a či predpoklady takéhoto úsudku boli zistené riadnym procesným postupom“
 
 ### § 10
 
@@ -269,6 +295,11 @@ Ide o diskrečné (fakultatívne, „môže") oprávnenie ministerstva udeliť a
 > (4) Ministerstvo udelí azyl aj dieťaťu narodenému azylantke na území Slovenskej republiky, ak je splnená povinnosť podľa § 4 ods. 5.
 
 Inštitút azylu na účel zlúčenia rodiny (tzv. odvodený azyl) rozširuje ochranu z hlavného azylanta na jeho najbližších rodinných príslušníkov — manžela, slobodné deti do 18 rokov a (pri maloletom slobodnom azylantovi) rodičov alebo osobu s osobnou starostlivosťou. Zákon vyžaduje kumulatívne splnenie hmotnoprávnych podmienok (trvanie manželstva už v čase odchodu z krajiny pôvodu, čím sa vylučujú účelovo uzavreté manželstvá po úteku, písomný súhlas azylanta) a procesných podmienok (zdržiavanie sa žiadateľov na území SR, absencia trvalého pobytu). Kľúčové obmedzenie stanovuje odsek 3: odvodený azyl prichádza do úvahy len vo vzťahu k azylantovi, ktorému bol azyl udelený podľa § 8 (konvenčný azyl) — nie vo vzťahu k azylantovi s azylom z humanitných dôvodov (§ 9) alebo k osobe s doplnkovou ochranou (pre tú platí paralelný, samostatný inštitút podľa § 13b). Odsek 4 dopĺňa fikciu narodenia — dieťa narodené azylantke na území SR sa nepovažuje len za žiadateľa (ako by vyplývalo zo všeobecnej úpravy pri deťoch narodených žiadateľkám), ale priamo za osobu, ktorej sa azyl udelí, ak zákonný zástupca splní informačnú povinnosť podľa § 4 ods. 5.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/3/2018](https://obcan.justice.sk/content/public/item/d811bd64-655a-4509-bcca-f961a14fb42c) — 27. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-3-2018.md)
+  > „S úvahami právnej zástupkyne sťažovateľa o možnostiach výkladu ust. § 9 zák. č. 480/2002 Z.z. pre účel zlúčenia rodiny sťažovateľa sa kasačný súd nestotožnil s poukazom, že na zlúčenie rodiny cudzinca s výnimkou prípadov uvedených v § 10, § 13b a § 31a zák. č. 480/2002 Z.z. sa vzťahuje zákon č. 404/2011 Z.z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
 
 ### § 11
 
@@ -303,6 +334,18 @@ Inštitút azylu na účel zlúčenia rodiny (tzv. odvodený azyl) rozširuje oc
 > c) proti rozhodnutiu podľa písmena b) nebola podaná správna žaloba.
 
 Zamietnutie žiadosti ako neprípustnej je procesným (nie meritórnym) rozhodnutím — ministerstvo sa v týchto prípadoch vecne nezaoberá otázkou, či žiadateľ spĺňa podmienky pre azyl alebo doplnkovú ochranu, pretože z formálnych dôvodov na to nie je (alebo nemusí byť) príslušné, prípadne žiadateľ už ochranu má alebo mohol mať inde. Písmená a), d) a e) reflektujú zásadu, že medzinárodná ochrana sa nemá duplicitne poskytovať tam, kde už bola efektívne priznaná inde (mimo EÚ, v inom členskom štáte EÚ) alebo tam, kde žiadateľ ako občan EÚ požíva iné formy ochrany v rámci únie. Písmeno b) zakotvuje koncept bezpečnej tretej krajiny (§ 2 písm. m)) s dôležitou výnimkou v prospech maloletých bez sprievodu, u ktorých sa vždy vyžaduje individuálne posúdenie najlepšieho záujmu. Písmeno c) odkazuje na dublinský mechanizmus určovania príslušného štátu (nariadenie Dublin III), pričom počas zisťovania príslušnosti neplynie lehota na rozhodnutie (odsek 4) — praktický dôsledok je, že žiadateľ môže byť v neistote ohľadom výsledku konania dlhšie, než by zodpovedalo štandardným lehotám. Písmeno f) upravuje inštitút opakovanej žiadosti (tzv. following application) — ak už bolo o predchádzajúcej žiadosti právoplatne rozhodnuté negatívne a nedošlo k podstatnej zmene skutkového stavu (definovanej v odseku 2 aj v zmysle dodatočne predložených, ale už existujúcich skutočností), nová žiadosť sa zamietne bez vecného posúdenia — tento mechanizmus má zabrániť účelovému opakovanému podávaniu žiadostí s cieľom oddialiť vyhostenie, čo výslovne zohľadňuje aj posledná veta písmena f). Odsek 5 stanovuje výnimky z tohto pravidla najmä v prospech osôb vrátených v rámci dublinského konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sak/12/2023](https://obcan.justice.sk/content/public/item/ec2a0371-4778-4745-b993-26dbd6c139fd) — 22. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sak-12-2023.md)
+  > „Novú skutočnosť v zmysle doterajšej judikatúry Najvyššieho súdu SR, od ktorej nevidel dôvod sa Najvyšší správny súd Slovenskej republiky v teraz prejednávanej veci sa odkloniť, však môže predstavovať taká zmena pomerov v krajine pôvodu, v dôsledku ktorej by … sťažovateľ mohol byť vystavený prenasledovaniu z dôvodov uvedených v § 8 ZoA alebo z dôvodu hrozby vážneho bezprávia v zmysle § 2 písm. f) ZoA.“
+  >
+  > „Rozhodnutie o zamietnutí žiadosti ako neprípustnej podľa § 11 ods. 2 písm. f/ ZoA musí vždy obsahovať odôvodnený záver správneho orgánu o tom, že: 1) žiadateľ v opakovanej žiadosti o udelenie medzinárodnej ochrany neuvádza žiadne nové skutočnosti alebo zistenia relevantné z hľadiska azylu alebo doplnkovej ochrany, pričom novými skutočnosťami nie je možné rozumieť akékoľvek skutočnosti alebo zistenia, ale iba také ktoré, ktoré by na prvý pohľad mohli mať vplyv na udelenie medzinárodnej ochrany, a že: 2) nedošlo k takej zásadnej zmene situácie v krajine pôvodu, ktorá by mohla zakladať opodstatnenosť novej žiadosti o udelenie medzinárodnej ochrany.“
+  *Poznámka:* Označenie „§ 11 ods. 2 písm. f/“ v bode 40 je zrejmou chybou v písaní; právna veta rozhodnutia odkazuje na § 11 ods. 1 písm. f).
+- *NS SR* [1Sžak/7/2019](https://obcan.justice.sk/content/public/item/0f44c007-a3fc-4382-833f-851cb4ed863f) — 30. 7. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-7-2019.md)
+  > „V tomto prípade teda nie je potrebné posudzovať, či žiadateľ spĺňa podmienky na udelenie azylu alebo poskytnutie doplnkovej ochrany, ale bolo potrebné posúdiť to, či ide o opakovanú žiadosť o udelenie azylu, podanú z rovnakých dôvodov akými sťažovateľ dôvodil aj svoje predchádzajúce žiadosti, a či sa od právoplatného rozhodnutia o predošlej žiadosti skutkový stav podstatne nezmenil.“
+  >
+  > „Za danej situácie nebolo povinnosťou žalovaného opätovne preskúmavať žiadosť o azyl v jej merite, a teda ani odôvodniť, prečo za nezmeneného skutkového stavu nepovažoval za potrebné udeliť sťažovateľovi azyl z humanitárnych dôvodov.“
 
 ### § 12
 
@@ -348,6 +391,13 @@ Zamietnutie žiadosti ako neprípustnej je procesným (nie meritórnym) rozhodnu
 
 Na rozdiel od neprípustnosti (§ 11), kde sa žiadosť vecne neposudzuje, zamietnutie ako zjavne neopodstatnenej je meritórnym rozhodnutím spojeným so zrýchleným procesným režimom (60-dňová lehota podľa odseku 3, po uplynutí ktorej už tento typ rozhodnutia nemožno vydať). Odsek 1 zachytáva materiálne dôvody zjavnej neopodstatnenosti — žiadosť sa netýka konvenčných dôvodov azylu ani doplnkovej ochrany, alebo žiadateľ pochádza z bezpečnej krajiny pôvodu (vyvrátiteľná domnienka, ktorú možno v konkrétnom prípade vyvrátiť). Odsek 2 naproti tomu vymenúva procesné a správanie sa týkajúce indície nedôveryhodnosti alebo účelovosti žiadosti (neoprávnený vstup bez včasnej žiadosti, odmietnutie daktyloskopovania, predloženie falošných dokladov, nekonzistentné výpovede, zničenie dokladov, žiadosť podaná len na odvrátenie hroziaceho vyhostenia, opakovaná žiadosť bez podstatnej zmeny, bezpečnostné riziko) — tieto dôvody zodpovedajú katalógu zrýchleného konania podľa procedurálnej smernice EÚ. Zásadnou zárukou je absolútny zákaz použitia tohto zrýchleného a „stigmatizujúceho" zamietnutia voči maloletým bez sprievodu (odsek 4), čo je ďalším prejavom zásady najlepšieho záujmu dieťaťa (§ 2a) — u tejto kategórie žiadateľov musí byť žiadosť vždy posúdená v riadnom (nie zjavne neopodstatnenom) režime.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/2/2017](https://www.nsud.sk/data/att/c45/577956.9f7948.pdf) — 28. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-2-2017.md)
+  > „Vzhľadom na to, že správny orgán identifikoval skutočnosti, ktoré vyšli v priebehu konania najavo a ktoré mohli nasvedčovať existencii niektorého z azylovo relevantných dôvodov odôvodňujúcich udelenie azylu alebo poskytnutia doplnkovej ochrany, zaoberal sa nimi a na ich objektivizáciu vykonal dokazovanie, potom jeho konštatovanie existencie (zjavne) iných ako zo zákona vyplývajúcich dôvodov je nepresvedčivé a jednoznačne odôvodňujúce záver, že neboli splnené predpoklady na postup podľa § 12 zák. č. 480/2002 Z.z. a teda zamietnutie žiadosti ako zjavne neopodstatnenej.“
+- *NS SR* [1Sžak/5/2017](https://www.nsud.sk/data/att/d6b/573682.49bdb1.pdf) — 23. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-5-2017.md)
+  > „Vyššie uvedenej povinnosti sa orgán verejnej správy rozhodujúci o žiadosti o udelenie azylu nezbaví ani v prípade vydania rozhodnutia podľa § 12 ods. 1 písm. a) zák. č. 480/2002 Z.z. Aj keď vzhľadom na znenie § 20 ods. 4 zák. č. 480/2002 Z.z. správny orgán nerozhodne v osobitnom výroku o neposkytnutí doplnkovej ochrany, pre ustálenie záveru o zjavnej neopodstatnenosti žiadosti z pohľadu § 8, 10, 13a alebo 13b zák. č. 480/2002 Z.z. je s odkazom na vyššie uvedené body tohto rozsudku nevyhnutné, aby sa vysporiadal s otázkou, či neexistujú dôvody pre poskytnutie doplnkovej ochrany.“
+
 ### § 13
 
 > Neudelenie azylu
@@ -386,6 +436,13 @@ Na rozdiel od neprípustnosti (§ 11), kde sa žiadosť vecne neposudzuje, zamie
 
 Toto ustanovenie kombinuje jednak negatívne vymedzenie (neudelenie azylu pre nesplnenie pozitívnych podmienok podľa § 8 alebo § 10 — odsek 1), jednak samostatné vylučovacie (exkluzívne) klauzuly, ktoré transponujú čl. 1 F Ženevského dohovoru (odseky 2 a 3) a čl. 1 D a 1 E dohovoru (odsek 4). Vylučovacie klauzuly podľa odseku 2 sa uplatňujú bez ohľadu na to, či žiadateľ inak spĺňa podmienky prenasledovania — ide o osoby, ktoré sa dopustili zločinov proti mieru, vojnových zločinov, zločinov proti ľudskosti, závažných nepolitických trestných činov spáchaných v zahraničí pred podaním žiadosti alebo konania v rozpore s cieľmi OSN; vzťahujú sa aj na spolupáchateľov a účastníkov (odsek 3). Zmyslom tejto úpravy je, že azylové právo nemá poskytovať útočisko páchateľom najzávažnejších medzinárodných zločinov („azyl nie je pre zločincov"). Odsek 4 rieši osobitné situácie: písmeno a) sa týka osôb, ktoré už požívajú ochranu iných orgánov OSN (typicky Palestínčania pod mandátom UNRWA — ide o transpozíciu čl. 1D dohovoru), písmeno b) osôb s postavením porovnateľným s postavením štátnych občanov v inom štáte (čl. 1E), písmeno c) osôb s viacnásobným štátnym občianstvom, ktoré odmietajú ochranu jedného zo svojich štátov bez toho, aby šlo o krajinu prenasledovania, a písmeno d) zakotvuje koncept tzv. vnútornej ochrany (internal relocation alternative) — ak žiadateľ má reálnu a bezpečnú možnosť usadiť sa v inej, neohrozenej časti krajiny pôvodu, azyl sa mu neudelí. Odsek 5 dopĺňa osobitné bezpečnostné dôvody neudelenia azylu na účel zlúčenia rodiny.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sak/1/2026](https://obcan.justice.sk/content/public/item/e758724b-ddf2-4748-9b06-2fa7d78fdbaf) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sak-1-2026.md)
+  > „V kontexte na to, rovnako slovenský zákonodarca zaviedol do vnútroštátneho práva v podobe zákona č. 480/2002 Z.z. dôvody vylúčenia z postavenia utečenca, ktoré v podstate zodpovedajú dôvodom uvedeným v článku 1F Dohovoru o právnom postavení utečencov (porovnaj § 13 ods. 2). Rovnako dôvody vylúčenia v podstate zodpovedajú tým, ktoré sú uvedené v článku 12 ods. 2 písm. c/ smernice č. 2011/95/EÚ.“
+  >
+  > „Základné princípy a ciele Organizácie Spojených národov zahŕňajú spoločné opatrenia na predchádzanie a odstránenie ohrozenia mieru a aktov agresie, mierové riešenie sporov, rozvíjanie priateľských vzťahov medzi štátmi, rešpektovanie zásady rovnoprávnosti a práva národov na sebaurčenie, medzinárodnú spoluprácu v ekonomických, spoločenských, kultúrnych a humanitárnych záležitostiach a podporovanie zachovávania ľudských práv pre všetkých bez rozdielu.“
+
 ### § 13a
 
 > Poskytnutie doplnkovej ochrany
@@ -393,6 +450,11 @@ Toto ustanovenie kombinuje jednak negatívne vymedzenie (neudelenie azylu pre ne
 > Ministerstvo poskytne doplnkovú ochranu žiadateľovi, ak sú vážne dôvody domnievať sa, že by bol v prípade návratu do krajiny pôvodu vystavený reálnej hrozbe vážneho bezprávia, ak tento zákon neustanovuje inak.
 
 Doplnková ochrana je druhou, samostatnou formou medzinárodnej ochrany (popri azyle), ktorá reaguje na medzeru v ochrane poskytovanej Ženevským dohovorom — ten totiž viaže ochranu výlučne na prenasledovanie z piatich konvenčných dôvodov (§ 8), zatiaľ čo mnohé situácie vážneho ohrozenia života alebo dôstojnosti (trest smrti, mučenie, neľudské zaobchádzanie, bezprostredné ohrozenie civilistov v ozbrojenom konflikte — pozri definíciu vážneho bezprávia v § 2 písm. f)) nemusia mať žiadnu súvislosť s rasou, národnosťou, náboženstvom, politickým názorom či sociálnou skupinou. Štandard dokazovania je vyjadrený formuláciou „vážne dôvody domnievať sa" — ide o objektivizovaný test reálnej hrozby (real risk), ktorý zodpovedá štandardu vyvinutému v judikatúre Európskeho súdu pre ľudské práva k čl. 3 Dohovoru o ochrane ľudských práv a základných slobôd (zákaz mučenia a neľudského zaobchádzania) a je transpozíciou čl. 15 kvalifikačnej smernice EÚ. Doplnková ochrana má subsidiárnu povahu vo vzťahu k azylu — ak sú splnené podmienky konvenčného azylu podľa § 8, prednosť má azyl; doplnková ochrana sa poskytuje tam, kde chýba prenasledovací dôvod, ale existuje reálna hrozba vážneho bezprávia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/5/2017](https://www.nsud.sk/data/att/d6b/573682.49bdb1.pdf) — 23. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-5-2017.md)
+  > „Aj keď vzhľadom na znenie § 20 ods. 4 zák. č. 480/2002 Z.z. správny orgán nerozhodne v osobitnom výroku o neposkytnutí doplnkovej ochrany, pre ustálenie záveru o zjavnej neopodstatnenosti žiadosti z pohľadu § 8, 10, 13a alebo 13b zák. č. 480/2002 Z.z. je s odkazom na vyššie uvedené body tohto rozsudku nevyhnutné, aby sa vysporiadal s otázkou, či neexistujú dôvody pre poskytnutie doplnkovej ochrany.“
 
 ### § 13b
 
@@ -411,6 +473,11 @@ Doplnková ochrana je druhou, samostatnou formou medzinárodnej ochrany (popri a
 > (3) Ministerstvo poskytne doplnkovú ochranu aj dieťaťu narodenému na území Slovenskej republiky cudzinke, ktorej sa poskytla doplnková ochrana, ak je splnená povinnosť podľa § 4 ods. 5.
 
 Ustanovenie je zrkadlovým náprotivkom § 10 pre oblasť doplnkovej ochrany — rozširuje ochranu na manžela, slobodné deti do 18 rokov a (pri maloletom nositeľovi doplnkovej ochrany) na rodičov alebo osobu s osobnou starostlivosťou, za rovnakých hmotnoprávnych a procesných podmienok (trvanie manželského zväzku pred útekom z krajiny pôvodu, písomný súhlas, pobyt na území SR bez trvalého pobytu). Odsek 3 obdobne ako pri azyle rieši postavenie dieťaťa narodeného na území SR matke s doplnkovou ochranou — automaticky sa mu doplnková ochrana poskytne pri splnení informačnej povinnosti zákonného zástupcu podľa § 4 ods. 5. Paralelná existencia § 10 a § 13b odráža zásadnú systematiku zákona, ktorá dôsledne oddeľuje procesný aj hmotnoprávny režim azylu a doplnkovej ochrany napriek ich spoločnému zaradeniu pod pojem medzinárodná ochrana.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/3/2018](https://obcan.justice.sk/content/public/item/d811bd64-655a-4509-bcca-f961a14fb42c) — 27. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-3-2018.md)
+  > „S úvahami právnej zástupkyne sťažovateľa o možnostiach výkladu ust. § 9 zák. č. 480/2002 Z.z. pre účel zlúčenia rodiny sťažovateľa sa kasačný súd nestotožnil s poukazom, že na zlúčenie rodiny cudzinca s výnimkou prípadov uvedených v § 10, § 13b a § 31a zák. č. 480/2002 Z.z. sa vzťahuje zákon č. 404/2011 Z.z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
 
 ### § 13c
 
@@ -448,6 +515,19 @@ Vylučovacie klauzuly pre doplnkovú ochranu (odseky 2 a 3) v zásade kopírujú
 
 DRUHÁ HLAVA
 ZÁNIK AZYLU
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/4/2017](https://obcan.justice.sk/content/public/item/f231caac-52eb-470c-9e7e-192ccee0b60f) — 11. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-4-2017.md)
+  > „Teda aj v prípade, že žiadateľ o azyl spĺňa podmienky pre poskytnutie doplnkovej ochrany, je vylúčený z oprávnenia na doplnkovú ochranu tam, kde existujú vážne dôvody domnievať sa, že predstavuje nebezpečenstvo pre spoločnosť.“
+  >
+  > „Výklad spojenia nebezpečenstvo pre spoločnosť, ktorého sa týka podstatná časť argumentácie sťažovateľa, je do veľkej miery ponechaný na členských štátoch. Uvedené vychádza z čl. 33 ods. 2 Ženevského dohovoru, ktorý stanovuje výnimky z princípu non-refoulement zakotveného v spomínanom článku.“
+- *NS SR* [1Sžak/7/2018](https://obcan.justice.sk/content/public/item/20fd2ebf-97eb-467f-a752-95ce8fb71ae3) — 14. 8. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-7-2018.md)
+  > „Bez ohľadu na dôkaznú situáciu v prebiehajúcom trestnom konaní, už samotná skutočnosť, že navrhovateľ v danom čase nebol právoplatne odsúdený za spáchanie trestného činu, vo významnej miere spochybňuje opodstatnenosť aplikácie ust. § 13c ods. 2 písm. e) zák. č. 480/2002 Z.z“
+  >
+  > „Záver žalovaného o dôvodnom podozrení, že žiadateľ predstavuje nebezpečenstvo pre spoločnosť, ustálený v štádiu prebiehajúceho trestného konania, s prihliadnutím na vyššie uvedené dôvody, kasačný súd vyhodnotil ako neopodstatnený.“
+- *NS SR* [1Sžak/11/2017](https://obcan.justice.sk/content/public/item/448c1e22-9b6c-4d3c-8a6e-67cf3fc23f25) — 22. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-11-2017.md)
+  > „V súvislosti s aplikáciou vylučujúcej klauzuly v zmysle § 13c ods. 2 písm. e) zák. č. 480/2002 Z.z. je však zároveň nevyhnutné poukázať na ochranu poskytovanú podľa čl. 3 Dohovoru (zákaz mučenia, neľudského alebo ponižujúceho zaobchádzania) a Protokolov k Dohovoru č. 6 a 13, ktoré sú absolútnej povahy a teda sa na ne nevzťahuje žiadna výnimka (vylučovacia klauzula). Napriek tomu, že ako záruku takejto ochrany Dohovor poskytnutie medzinárodnej ochrany vo forme doplnkovej ochrany (ktorá je inštitútom komunitárneho práva) výslovne neuvádza, treba však vychádzať zo záväzku zmluvných strán vyplývajúceho z čl. 3 Dohovoru nevyhostiť osobu, ktorá sa na jej území nachádza, do tretej krajiny, v ktorej by mohli byť práva podľa uvedeného článku porušené a teda ponechať ju na svojom území“
 
 ### § 14
 
