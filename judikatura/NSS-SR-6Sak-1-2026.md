@@ -18,6 +18,11 @@
 >
 > „Základné princípy a ciele Organizácie Spojených národov zahŕňajú spoločné opatrenia na predchádzanie a odstránenie ohrozenia mieru a aktov agresie, mierové riešenie sporov, rozvíjanie priateľských vzťahov medzi štátmi, rešpektovanie zásady rovnoprávnosti a práva národov na sebaurčenie, medzinárodnú spoluprácu v ekonomických, spoločenských, kultúrnych a humanitárnych záležitostiach a podporovanie zachovávania ľudských práv pre všetkých bez rozdielu.“
 
+**K § 3:**
+
+> „V správnom konaní o udelenie azylu, ktoré začína vyhlásením cudzinca zaznamenaným na úradnom tlačive podľa § 3 ods. 1 a 3 zákona č. 480/2002 Z.z., správny orgán primárne skúma, či žiadateľ spĺňa dôvody taxatívne stanovené v § 8 zákona (inkluzívna klauzula).“
+
 ## Citované v komentári
 
 - § 13 — [01-chapter.md](../01-chapter.md)
+- § 3 — [01-chapter.md](../01-chapter.md)

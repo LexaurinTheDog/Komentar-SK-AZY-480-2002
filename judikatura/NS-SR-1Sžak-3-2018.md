@@ -20,7 +20,12 @@
 
 > „S úvahami právnej zástupkyne sťažovateľa o možnostiach výkladu ust. § 9 zák. č. 480/2002 Z.z. pre účel zlúčenia rodiny sťažovateľa sa kasačný súd nestotožnil s poukazom, že na zlúčenie rodiny cudzinca s výnimkou prípadov uvedených v § 10, § 13b a § 31a zák. č. 480/2002 Z.z. sa vzťahuje zákon č. 404/2011 Z.z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
 
+**K § 31a:**
+
+> „S úvahami právnej zástupkyne sťažovateľa o možnostiach výkladu ust. § 9 zák. č. 480/2002 Z.z. pre účel zlúčenia rodiny sťažovateľa sa kasačný súd nestotožnil s poukazom, že na zlúčenie rodiny cudzinca s výnimkou prípadov uvedených v § 10, § 13b a § 31a zák. č. 480/2002 Z.z. sa vzťahuje zákon č. 404/2011 Z.z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
+
 ## Citované v komentári
 
 - § 10 — [01-chapter.md](../01-chapter.md)
 - § 13b — [01-chapter.md](../01-chapter.md)
+- § 31a — [02-chapter.md](../02-chapter.md)

@@ -330,6 +330,12 @@ Zatiaľ čo § 22 upravuje najmä práva žiadateľa, § 23 je zrkadlovým ustan
 
 Ustanovenie upravuje inštitút priepustky ako nástroja kontroly pohybu žiadateľa mimo azylového zariadenia, ktorý vyvažuje obmedzenie osobnej slobody so zachovaním prehľadu ministerstva o mieste pobytu žiadateľa (relevantné napríklad pre doručovanie a plynulé vedenie konania vrátane pohovorov). Krátkodobé opustenie zariadenia (do 24 hodín) je voľnejšie, zatiaľ čo dlhší pobyt mimo zariadenia (až na sedem dní) je viazaný na predchádzajúce vykonanie pohovoru a povinnosť uviesť miesto pobytu — ide o logickú väzbu, keďže po vykonaní pohovoru je riziko zmarenia posúdenia žiadosti neprítomnosťou žiadateľa nižšie. Vylúčenie aplikácie správneho poriadku na vydávanie priepustky opäť zdôrazňuje jej správno-technický, prevádzkový charakter bez nároku na formálne správne konanie. Dôležitým praktickým dôsledkom neprítomnosti v zariadení je strata nároku na stravovanie alebo stravné podľa § 22 ods. 4 písm. b) počas tejto doby, čo je logickým odrazom skutočnosti, že štát nehradí náklady na stravu poskytovanú mimo zariadenia. Odsek 2 obmedzuje diskrečnú právomoc ministerstva odmietnuť vydanie priepustky len na dva taxatívne vymedzené dôvody — verejný poriadok (napríklad bezpečnostné riziko) alebo nevyhnutnú osobnú účasť žiadateľa na konaní (napríklad plánovaný pohovor alebo iný procesný úkon), čím sa zabraňuje svojvoľnému obmedzovaniu slobody pohybu žiadateľov nad rámec skutočne odôvodnených prípadov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Szak/3/2019](https://obcan.justice.sk/content/public/item/b8a08aab-dd0f-4555-abee-9c97100af751) — 21. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Szak-3-2019.md)
+  > „V zmysle § 88a je policajt oprávnený zaistiť žiadateľa o udelenie azylu, ak na dosiahnutie účelu zaistenia nie je možné využiť iné menej závažné prostriedky z ďalej uvedených zákonných dôvodov. V prípade navrhovateľa ako žiadateľa o azyl prichádzalo do úvahy [§ 23 ods. 3 písm. c), resp. § 23a ods. 1 zákona č. 480/2002 Z.z.] zdržiavanie sa v azylovom zariadení bez možnosti udelenia priepustky, čím sa správny orgán prirodzene nezaoberal, nakoľko so sťažovateľom nekonal ako so žiadateľom o azyl (aplikoval dôvod podľa § 88 ods. 1 písm. c) zák. č. 404/2011 Z.z.).“
+  *Poznámka:* § 88a citovaný v úryvku je ustanovenie zákona č. 404/2011 Z. z. o pobyte cudzincov.
+
 ### § 23b
 
 > (1) Preukaz žiadateľa je neplatný, ak uplynula doba jeho platnosti. Pred uplynutím tejto doby je preukaz neplatný, ak cudzinec už nie je žiadateľom.
@@ -492,6 +498,14 @@ Piata časť zákona upravuje samostatný, od individuálneho azylového konania
 
 Kľúčovým pojmovým znakom dočasného útočiska je jeho účel — na rozdiel od azylu, ktorý reaguje na individuálne prenasledovanie konkrétnej osoby, dočasné útočisko cieli na plošné, hromadné ohrozenie širokého okruhu osôb pochádzajúcich z tej istej krajiny alebo oblasti postihnutej vojnovým konfliktom, endemickým násilím, humanitárnou katastrofou alebo systematickým porušovaním ľudských práv (odsek 1). Táto odlišnosť má zásadný praktický dôsledok — kým azyl vyžaduje individuálne posúdenie každej žiadosti podľa kritérií rozvedených v § 19a, dočasné útočisko funguje na princípe kolektívneho vyhlásenia vzťahujúceho sa na celú definovanú skupinu osôb bez potreby preukazovať individuálne prenasledovanie, čo umožňuje podstatne rýchlejšiu reakciu štátu pri masovom prílive osôb. Odsek 2 zakotvuje kľúčový spúšťací mechanizmus — dočasné útočisko vyhlasuje vláda Slovenskej republiky, štandardne v nadväznosti na rozhodnutie Rady Európskej únie o existencii hromadného prílevu vysídlených osôb (podľa smernice EÚ o dočasnej ochrane, ktorá bola po dlhé roky od svojho prijatia v praxi neaktivovaná až do vypuknutia agresie proti Ukrajine), pričom vláda zároveň určuje časové, vecné a finančné parametre poskytovania ochrany. Zákon však výslovne pripúšťa aj čisto vnútroštátne vyhlásenie dočasného útočiska bez predchádzajúceho rozhodnutia Rady EÚ, čo ponecháva Slovenskej republike autonómny priestor reagovať na humanitárnu krízu aj vtedy, keď by na úrovni Únie k spoločnému rozhodnutiu nedošlo alebo by bolo oneskorené.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Szak/2/2024](https://obcan.justice.sk/content/public/item/a7c68484-5543-4322-90d6-96de6763d25f) — 12. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Szak-2-2024.md)
+  > „Podľa § 29 ods. 1 zákona č. 480/2002 Z. z. sa dočasné útočisko poskytuje na účely ochrany cudzincov pred vojnovým konfliktom, endemickým násilím, následkami humanitárnej katastrofy alebo sústavným, alebo hromadným porušovaním ľudských práv v ich krajine pôvodu. Vo svojej podstate tak ide o formu poskytovania ochrany adresnej avšak de facto nepersonalizovanej, kde nosným kritériom jej udelenia nie je ani tak osoba cudzinca ako skôr priestor, ktorý cudzinec z vyššie uvedených dôvodov opúšťa.“
+  >
+  > „Zároveň ustanovenie § 81 cit. zák. explicitne nekvalifikuje status dočasného útočiska ako prekážku administratívneho vyhostenia, pričom najvyšší správny súd ani nevzhliadol takú interpretáciu tejto normy, ktorá by mohla viesť k opačnému záveru.“
+  *Poznámka:* „§ 81 cit. zák.“ je ustanovenie zákona č. 404/2011 Z. z. o pobyte cudzincov.
+
 ### § 30
 
 > (1) Konanie o poskytnutie dočasného útočiska sa začína vyhlásením cudzinca na policajnom útvare podľa odseku 2 o tom, že žiada o poskytnutie dočasného útočiska na území Slovenskej republiky, ak v § 31 ods. 3 nie je ustanovené inak. Za cudzinca, ktorý nenadobudol plnoletosť, vyhlásenie podáva jeho zákonný zástupca alebo súdom ustanovený opatrovník; maloletý musí byť prítomný pri podávaní vyhlásenia. Konanie o poskytnutie dočasného útočiska sa nezačne, ak
@@ -581,6 +595,11 @@ Toto rozsiahle ustanovenie upravuje jadro samotného konania o poskytnutie doča
 > c) iným blízkym príbuzným, ako sú uvedení v písmenách a) a b), ak žili s odídencom v spoločnej domácnosti a boli úplne alebo čiastočne odkázaní na odídenca.
 
 Ustanovenie rozširuje okruh osôb požívajúcich dočasné útočisko aj o rodinných príslušníkov osoby, ktorej už bolo dočasné útočisko priznané (v terminológii zákona „odídenca"), a to bez potreby samostatného preukazovania splnenia všeobecných podmienok podľa § 29 — postačuje preukázanie kvalifikovanej rodinnej väzby. Písmeno a) sa vzťahuje na manžela, pričom vyžaduje trvanie manželstva už v čase odchodu z krajiny pôvodu (čím sa vylučujú účelovo uzavreté manželstvá po úteku) a predchádzajúci písomný súhlas odídenca so zlúčením (ochrana jeho autonómnej vôle). Písmeno b) zahŕňa slobodné deti odídenca aj slobodné deti jeho manžela (teda aj nevlastné deti) do 18 rokov veku, čo reflektuje štandardný okruh nezaopatrených detí v rodinnom práve. Písmeno c) napokon otvára možnosť zlúčenia aj s inými blízkymi príbuznými nad rámec užšej rodiny, avšak len za prísnejších podmienok — museli s odídencom žiť v spoločnej domácnosti a byť naň úplne alebo čiastočne odkázaní, čo v praxi typicky dopadá na starších rodičov, súrodencov alebo iných závislých členov širšej rodiny, ktorí reálne tvorili jednu hospodáriacu jednotku už pred útekom z krajiny pôvodu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžak/3/2018](https://obcan.justice.sk/content/public/item/d811bd64-655a-4509-bcca-f961a14fb42c) — 27. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžak-3-2018.md)
+  > „S úvahami právnej zástupkyne sťažovateľa o možnostiach výkladu ust. § 9 zák. č. 480/2002 Z.z. pre účel zlúčenia rodiny sťažovateľa sa kasačný súd nestotožnil s poukazom, že na zlúčenie rodiny cudzinca s výnimkou prípadov uvedených v § 10, § 13b a § 31a zák. č. 480/2002 Z.z. sa vzťahuje zákon č. 404/2011 Z.z. o pobyte cudzincov a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
 
 ### § 32
 
