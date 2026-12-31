@@ -266,6 +266,14 @@ Toto ustanovenie je kľúčovým pilierom faktického postavenia žiadateľa —
   >
   > „V danom prípade tak v prípade sťažovateľa, zaisteného na základe preskúmavaného rozhodnutia podľa ustanovenia § 88 ods. 1 písm. b) zák. č. 404/2011 Z.z. na účel výkonu administratívneho vyhostenia, došlo k zmene skutkových okolností a žalovaný mal povinnosť sa s týmito novými skutočnosťami zaoberať a v prípade, že sa rozhodol ponechať sťažovateľa v zaistení (pôvodne za účelom výkonu administratívneho vyhostenia) aj po podaní žiadosti o azyl, mal žalovaný vydať nové rozhodnutie o zaistení žiadateľa o azyl, v ktorom by bol presne špecifikovaný dôvod zaistenia, resp. ponechania v zaistení cudzinca v zmysle § 88a zák. č. 404/2011 Z.z. a článku 8 ods. 3 Smernice č. 2013/33/EÚ, čo však žalovaný neurobil.“
 
+**Prebiehajúce azylové konanie a uskutočniteľnosť návratu.** Pri posudzovaní zaistenia na účely návratu na Ukrajinu Najvyšší súd vychádzal aj z oprávnenia žiadateľa zdržiavať sa na území Slovenska podľa odseku 1 s výhradou zákonných výnimiek. Správny orgán mal skúmať, či prebiehajúce azylové konanie, o ktorom vedel pred rozhodnutím o zaistení, nebráni uskutočneniu návratu.
+
+*NS SR, rozsudok zo dňa 13. 8. 2014, [1Sža/23/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165983), ECLI:SK:NSSR:2014:7014200742.2.*
+
+**Chýbajúce pobytové oprávnenie podľa predpisov o pobyte cudzincov.** Pri hodnotení rizika úteku nebolo možné z absencie niektorého z typov pobytu podľa zákona o pobyte cudzincov bez ďalšieho vyvodiť neoprávnený pobyt žiadateľa. Súd poukázal na jeho oprávnenie zdržiavať sa na území Slovenska počas konania o azyle podľa odseku 1, ak zákon o azyle alebo osobitný predpis neustanovuje inak.
+
+*NS SR, rozsudok zo dňa 30. 3. 2016, [10SZa/8/2016](https://obcan.justice.sk/content/public/item/665e5cc7-6026-45aa-9c9f-1ec02e0ac014), ECLI:SK:NSSR:2016:1016200143.1.*
+
 ### § 23
 
 > (1) Žiadateľ starší ako 14 rokov je po podaní vyhlásenia povinný podrobiť sa odňatiu daktyloskopických odtlačkov, ktoré zabezpečí policajný útvar.
